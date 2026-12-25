@@ -21,6 +21,11 @@ Bez oznake je već odlučeno (izvor je u zagradi), **Predlog** čeka Igorovu pot
 7. **Toplo, domaće, ručno pravljeno.** Nikad hladno ni korporativno (`.claude/commands/brand.md`).
 8. **Isti brend u svim formatima** (`.claude/commands/brand.md`). Najviše dva fonta po objavi. Druga rečenica je **Predlog**.
 
+## Izgled brenda
+
+**Merodavan je sajt** ruzinidomacikolaci (Igor, 25. 12. 2026): čokoladno crna, krem i roze, sa fontovima Instrument Serif i Manrope. Studio je još krem,
+šljiva i zlatna. Prelaz je poseban posao: ne menjaj boje usput i ne uvodi nove.
+
 ## Zastarelo, ne prati
 
 `design-ref/tokens.css` (crvena, siva, bez zaobljenja) je polazni predložak, a ne izgled Studija. Važi `src/app/globals.css`.
@@ -29,6 +34,4 @@ tekst na objavi.
 
 ## Pitanja za Igora
 
-- ❓ **Koje su prave boje brenda?** Studio je krem, šljiva i zlatna, porudžbenica ljubičasta, a novi sajt čokoladno crn sa rozom. Kupac ih vidi
-  kao tri različita brenda.
 - ❓ Zlatno dugme ima tekst sa kontrastom 3,6:1, a za sitan tekst WCAG AA traži 4,5:1. Tamniji tekst ili svetlija zlatna?
