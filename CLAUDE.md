@@ -38,6 +38,10 @@ workflow ovde). Nova migracija = novi numerisan fajl, nikad izmena postojećeg.
   koristi primarno na iPhone-u, vodi računa o tap target-ima. Nema service worker-a,
   pa nema offline keširanja o kom treba brinuti.
 
+## Provera i bezbednost
+- Pre „gotovo je“ prođi `.claude/skills/verify/SKILL.md` (lint, build, ceo tok do izvezenog fajla).
+- Pre rada sa tokenima, API rutama ili objavljivanjem pročitaj `docs/SECURITY.md`. Repo je javan: nalazi idu Igoru, ne u PR.
+
 ## Accounts & access
 - Island: RDK — GitHub `ruzicanakaradic-dev`, Vercel nalog "Ruzica's projects".
 - Supabase projekat: `studio` (ref `nzaqciwlqjdlyxifmsot`, West EU/Ireland).
